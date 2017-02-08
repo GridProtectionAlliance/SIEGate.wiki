@@ -1,0 +1,1 @@
+[Establishing a Data Gap Recovery Archive](https://github.com/GridProtectionAlliance/SIEGate/blob/master/Source/Documentation/wiki/DataGapRecovery.md)
